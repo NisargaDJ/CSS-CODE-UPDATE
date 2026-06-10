@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete CSS Practice</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+padding:20px;
+}
+
+h1{
+text-align:center;
+color:darkblue;
+margin-bottom:20px;
+}
+
+#main-title{
+font-size:40px;
+}
+
+.section{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+
+.section p{
+color:#444;
+}
+
+.section > h2{
+color:green;
+}
+
+button:hover{
+background:black;
+}
+
+.colors{
+background:rgb(200,230,255);
+color:#003366;
+padding:10px;
+}
+
+.units{
+width:50%;
+height:100px;
+background:orange;
+font-size:2rem;
+}
+
+.text{
+font-size:24px;
+font-weight:bold;
+text-align:center;
+text-transform:uppercase;
+letter-spacing:3px;
+line-height:2;
+}
+
+.font{
+font-family:Verdana;
+}
+
+.box-model{
+width:250px;
+padding:30px;
+border:5px solid red;
+margin:20px;
+background:lightyellow;
+}
+
+.display-inline{
+display:inline;
+background:red;
+}
+
+.display-block{
+display:block;
+background:lightgreen;
+margin-top:10px;
+}
+
+.display-inlineblock{
+display:inline-block;
+width:150px;
+background:lightblue;
+}
+
+.position-parent{
+position:relative;
+height:150px;
+background:#ddd;
+}
+
+.position-child{
+position:absolute;
+top:20px;
+left:30px;
+background:red;
+padding:10px;
+}
+
+.flex{
+display:flex;
+justify-content:space-around;
+align-items:center;
+gap:10px;
+}
+
+.flex div{
+background:tomato;
+padding:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr 1fr;
+gap:10px;
+}
+
+.grid div{
+background:skyblue;
+padding:20px;
+}
+
+.transform:hover{
+transform:
+rotate(10deg)
+scale(1.1)
+translateX(20px);
+}
+
+.transition{
+background:blue;
+color:white;
+padding:15px;
+transition:1s;
+}
+
+.transition:hover{
+background:red;
+}
+
+@keyframes move{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(300px);
+}
+
+}
+
+.animation{
+width:100px;
+padding:20px;
+background:purple;
+color:white;
+animation:move 3s infinite;
+}
+
+.responsive{
+display:flex;
+gap:20px;
+}
+
+.responsive div{
+flex:1;
+background:gold;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.responsive{
+flex-direction:column;
+}
+
+body{
+background:#d7f8ff;
+}
+
+h1{
+font-size:28px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="main-title">Complete CSS Topics</h1>
+
+<section class="section">
+<h2>Selectors</h2>
+<p>Element Selector</p>
+<button>Hover Me</button>
+</section>
+
+<section class="section colors">
+<h2>Colors</h2>
+<p>Color and background example</p>
+</section>
+
+<section class="section">
+<h2>Units</h2>
+<div class="units">px rem %</div>
+</section>
+
+<section class="section">
+<h2>Text & Fonts</h2>
+<p class="text font">Learning CSS</p>
+</section>
+
+<section class="section">
+<h2>Box Model</h2>
+<div class="box-model">
+Padding Border Margin
+</div>
+</section>
+
+<section class="section">
+<h2>Display</h2>
+
+<span class="display-inline">
+Inline
+</span>
+
+<div class="display-block">
+Block
+</div>
+
+<div class="display-inlineblock">
+Inline Block
+</div>
+
+</section>
+
+<section class="section">
+<h2>Position</h2>
+
+<div class="position-parent">
+
+<div class="position-child">
+Absolute
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+<h2>Flexbox</h2>
+
+<div class="flex">
+
+<div>1</div>
+<div>2</div>
+<div>3</div>
+
+</div>
+
+</section>
+
+<section class="section">
+<h2>Grid</h2>
+
+<div class="grid">
+
+<div>A</div>
+<div>B</div>
+<div>C</div>
+
+</div>
+
+</section>
+
+<section class="section">
+<h2>Transform</h2>
+
+<button class="transform">
+Hover
+</button>
+
+</section>
+
+<section class="section">
+<h2>Transition</h2>
+
+<button class="transition">
+Hover
+</button>
+
+</section>
+
+<section class="section">
+<h2>Animation</h2>
+
+<div class="animation">
+Move
+</div>
+
+</section>
+
+<section class="section">
+<h2>Responsive Design + Media Query</h2>
+
+<div class="responsive">
+
+<div>Box 1</div>
+
+<div>Box 2</div>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
